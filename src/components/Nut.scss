@@ -13,9 +13,9 @@
   svg {
     width: 30%;
     height: auto;
+    fill: currentcolor;
     animation: spin linear infinite;
     animation-duration: calc(2s * 1 / var(--speed));
-    fill: currentcolor;
 
     @if $env == 'test' {
       fill: none;
