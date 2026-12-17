@@ -418,10 +418,10 @@
     estraverse "^5.3.0"
     picomatch "^4.0.2"
 
-"@tooooools/ui@^1.7.0":
-  version "1.7.0"
-  resolved "https://registry.yarnpkg.com/@tooooools/ui/-/ui-1.7.0.tgz#f9aba355457b8935241925f0733ca86a948f5b2d"
-  integrity sha512-zuXTnaFfluYuoSBDdsLZKP4iqafA/KM7XRIytFro4FrvTgGOcXgRdeu1wxLueSZqAUVWD0PCe9lQh993CjLfdQ==
+"@tooooools/ui@^2.12.0":
+  version "2.12.0"
+  resolved "https://registry.yarnpkg.com/@tooooools/ui/-/ui-2.12.0.tgz#8bc6cd5bdcde728e26f33a6064a5c562053d679e"
+  integrity sha512-GnDQfriASz8fZvVQoA3SaIK4g2AD5kMBB/gcdpW2qghw9rR4MNEAjs7rAHFx5vvOpmyeqbTLGZVW7Re7Q6pXUA==
   dependencies:
     debounce "^1.2.1"
 

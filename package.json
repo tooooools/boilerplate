@@ -29,6 +29,6 @@
     "vite": "^4.2.1"
   },
   "dependencies": {
-    "@tooooools/ui": "^1.7.0"
+    "@tooooools/ui": "^2.12.0"
   }
 }
